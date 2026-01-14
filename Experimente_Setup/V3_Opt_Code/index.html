@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>V3: Architektur-Optimierung</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+    <link rel="preload" as="image" href="img/hero.jpg">
+    
+    <script src="js/blocking.js" defer></script>
+</head>
+<body>
+    <header class="hero">
+        <img src="img/hero.jpg" alt="Hero Bild LCP Candidate" width="1200" height="800" fetchpriority="high">
+        <h1>V3: Nur Code-Optimierung (JPEG)</h1>
+    </header>
+    <main class="gallery">
+        <img src="img/img1.jpg" alt="Bild 1" loading="lazy">
+        <img src="img/img2.jpg" alt="Bild 2" loading="lazy">
+        <img src="img/img3.jpg" alt="Bild 3" loading="lazy">
+        <img src="img/img4.jpg" alt="Bild 4" loading="lazy">
+        <img src="img/img5.jpg" alt="Bild 5" loading="lazy">
+        <img src="img/img6.jpg" alt="Bild 6" loading="lazy">
+    </main>
+    <footer>Versuchsreihe 3: Code Priorisierung</footer>
+</body>
+</html>
